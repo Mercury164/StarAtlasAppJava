@@ -1,0 +1,37 @@
+R_DEF: Internal format may change without notice
+local
+color bg
+color btn
+color btnDark
+color panel
+color text
+color textDim
+drawable bg_solid
+id btnAgain
+id btnStart
+id cardImage
+id cardPanel
+id ivImage
+id optionsContainer
+id tvDesc
+id tvDone
+id tvObjectName
+id tvQuestion
+id tvScore
+id tvTitle
+id tvTopLeft
+id tvTopRight
+layout activity_main
+layout activity_quiz
+layout activity_result
+string app_name
+string done
+string home_desc
+string home_title
+string play_again
+string result_fmt
+string start
+string who
+style OptionButton
+style PrimaryButton
+style Theme.StarAtlas

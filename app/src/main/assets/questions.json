@@ -1,0 +1,244 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "title": "Галактика",
+      "image": "galaxy.png",
+      "options": [
+        "Сатурн",
+        "Туманность",
+        "Солнце",
+        "Галактика"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "q2",
+      "title": "Сатурн",
+      "image": "saturn.png",
+      "options": [
+        "Сатурн",
+        "Марс",
+        "Уран",
+        "Нептун"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q3",
+      "title": "Марс",
+      "image": "mars.png",
+      "options": [
+        "Венера",
+        "Марс",
+        "Земля",
+        "Меркурий"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q4",
+      "title": "Земля",
+      "image": "earth.png",
+      "options": [
+        "Юпитер",
+        "Сатурн",
+        "Земля",
+        "Уран"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q5",
+      "title": "Юпитер",
+      "image": "jupiter.png",
+      "options": [
+        "Юпитер",
+        "Солнце",
+        "Плутон",
+        "Луна"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q6",
+      "title": "Нептун",
+      "image": "neptune.png",
+      "options": [
+        "Венера",
+        "Уран",
+        "Нептун",
+        "Марс"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "q7",
+      "title": "Уран",
+      "image": "uranus.png",
+      "options": [
+        "Сатурн",
+        "Уран",
+        "Меркурий",
+        "Земля"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q8",
+      "title": "Венера",
+      "image": "venus.png",
+      "options": [
+        "Венера",
+        "Нептун",
+        "Юпитер",
+        "Уран"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q9",
+      "title": "Меркурий",
+      "image": "mercury.png",
+      "options": [
+        "Меркурий",
+        "Марс",
+        "Плутон",
+        "Луна"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q10",
+      "title": "Луна",
+      "image": "moon.png",
+      "options": [
+        "Комета",
+        "Луна",
+        "Звезда",
+        "Галактика"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q11",
+      "title": "Солнце",
+      "image": "sun.png",
+      "options": [
+        "Солнце",
+        "Марс",
+        "Луна",
+        "Плутон"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q12",
+      "title": "Комета",
+      "image": "comet.png",
+      "options": [
+        "Комета",
+        "Астероид",
+        "Спутник",
+        "Туманность"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q13",
+      "title": "Туманность",
+      "image": "nebula.png",
+      "options": [
+        "Туманность",
+        "Галактика",
+        "Звезда",
+        "Комета"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q14",
+      "title": "Астероид",
+      "image": "asteroid.png",
+      "options": [
+        "Планета",
+        "Астероид",
+        "Комета",
+        "Звезда"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q15",
+      "title": "Спутник",
+      "image": "satellite.png",
+      "options": [
+        "Спутник",
+        "Луна",
+        "Солнце",
+        "Марс"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q16",
+      "title": "Звезда",
+      "image": "star.png",
+      "options": [
+        "Комета",
+        "Звезда",
+        "Туманность",
+        "Астероид"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "q17",
+      "title": "Созвездие",
+      "image": "constellation.png",
+      "options": [
+        "Созвездие",
+        "Галактика",
+        "Планета",
+        "Спутник"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q18",
+      "title": "Чёрная дыра",
+      "image": "blackhole.png",
+      "options": [
+        "Чёрная дыра",
+        "Комета",
+        "Звезда",
+        "Луна"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q19",
+      "title": "Ракета",
+      "image": "rocket.png",
+      "options": [
+        "Ракета",
+        "Спутник",
+        "Комета",
+        "Астероид"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "q20",
+      "title": "Плутон",
+      "image": "pluto.png",
+      "options": [
+        "Плутон",
+        "Марс",
+        "Нептун",
+        "Сатурн"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

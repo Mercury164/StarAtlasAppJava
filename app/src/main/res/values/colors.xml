@@ -1,0 +1,8 @@
+<resources>
+    <color name="bg">#0B1020</color>
+    <color name="panel">#121A33</color>
+    <color name="text">#FFFFFF</color>
+    <color name="textDim">#C9D4FF</color>
+    <color name="btn">#4B78FF</color>
+    <color name="btnDark">#24345E</color>
+</resources>

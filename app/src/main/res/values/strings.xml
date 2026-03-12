@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Звёздный атлас</string>
+
+    <string name="home_title">Звёздный атлас</string>
+    <string name="home_desc">Викторина: 10 вопросов, 4 варианта ответа.\nУгадай космический объект по картинке!</string>
+    <string name="start">Начать</string>
+
+    <string name="who">Кто на картинке?</string>
+
+    <string name="done">Готово!</string>
+    <string name="result_fmt">Результат: %1$d из %2$d</string>
+    <string name="play_again">Играть ещё раз</string>
+</resources>
